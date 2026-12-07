@@ -1,0 +1,6 @@
+# Files the EB CLI (eb deploy) leaves out of the upload.
+# Elastic Beanstalk runs npm install itself, so node_modules is not needed.
+node_modules/
+.env
+.DS_Store
+*.code-workspace

@@ -1,0 +1,10 @@
+/* Keeps the landing image from getting too large on wide screens. */
+.landing-image {
+    max-width: 900px;
+    width: 100%;
+}
+
+/* Gives the map a height; Leaflet maps are invisible without one. */
+#map {
+    height: 400px;
+}
